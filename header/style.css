@@ -1,0 +1,106 @@
+/* GERAIS */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #0a0a0a;
+  color: #e6e6e6;
+}
+
+main {
+  padding: 40px;
+  text-align: center;
+}
+
+/* HEADER NEON */
+.neon-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #111;
+  border-bottom: 2px solid #0f0;
+  box-shadow: 0 0 20px #0f0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  padding-right: 1%;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #0f0;
+  text-shadow: 0 0 5px #0f0, 0 0 15px #0f0, 0 0 30px #0f0;
+  border: 2px solid #0f0;
+  border-radius: 8px;
+  box-shadow: 0 0 5px #0f0, 0 0 15px #0f0;
+}
+
+.logo img {
+  height: 100px;
+  width: auto;
+  border-radius: 8px;
+}
+
+.nav-links a {
+  margin: 0 15px;
+  color: #0f0;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+  text-shadow: 0 0 5px #0f0;
+}
+
+.nav-links a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-controls input,
+.header-controls select {
+  padding: 6px 10px;
+  border: 1px solid #0f0;
+  border-radius: 6px;
+  background: transparent;
+  color: #0f0;
+  outline: none;
+  text-shadow: 0 0 5px #0f0;
+  transition: 0.3s;
+}
+
+.header-controls input::placeholder {
+  color: #0f0;
+  opacity: 0.7;
+}
+
+.header-controls input:focus,
+.header-controls select:focus {
+  box-shadow: 0 0 10px #0f0;
+  border-color: #0f0;
+}
+
+.header-controls button {
+  padding: 8px 16px;
+  background: #0f0;
+  border: none;
+  border-radius: 6px;
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+}
+
+.header-controls button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px #0f0, 0 0 30px #0f0;
+}
