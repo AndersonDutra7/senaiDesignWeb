@@ -1,0 +1,49 @@
+.acordeao-wrapper {
+  max-width: 700px;
+  margin: 40px auto;
+  border: 2px solid var(--color-primary);
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+.acordeao-item + .acordeao-item {
+  border-top: 1px solid var(--color-primary);
+}
+
+.acordeao-titulo {
+  width: 100%;
+  padding: 15px 20px;
+  text-align: left;
+  background: var(--color-bg);
+  color: var(--color-primary);
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  border: none;
+  outline: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: 0.3s;
+}
+
+.acordeao-titulo:hover {
+  background: rgba(0, 255, 0, 0.1);
+}
+
+.acordeao-conteudo {
+  max-height: 0;
+  overflow: hidden;
+  padding: 0 20px;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-size: 0.95rem;
+  line-height: 1.5rem;
+  transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.acordeao-item.active .acordeao-conteudo {
+  max-height: 200px;
+  padding: 10px 20px;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SENAI Design Web</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="header/header.css" />
+    <link rel="stylesheet" href="footer/footer.css" />
+    <link rel="stylesheet" href="cards/cards.css" />
+    <link rel="stylesheet" href="acordeao/acordeao.css" />
+    <link rel="stylesheet" href="carroussel/carroussel.css" />
+    <script src="cards/cards.js" defer></script>
+    <script src="acordeao/acordeao.js" defer></script>
+    <script src="carroussel/carroussel.js" defer></script>
+  </head>
+
+  <body>
+    <!-- Header -->
+    <div id="header-container"></div>
+
+    <!-- Conteúdo principal -->
+    <main class="main-container">
+      <aside class="menu-lateral">
+        <!-- Links, categorias, filtros -->
+      </aside>
+
+      <section class="area-conteudo">
+        <div id="cards-container"></div>
+        <div id="acordeao-container"></div>
+        <div id="carroussel-container"></div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <div id="footer-container"></div>
+
+    <script>
+      async function carregarComponente(id, caminho) {
+        const elemento = document.getElementById(id);
+        try {
+          const resposta = await fetch(caminho);
+          const html = await resposta.text();
+          elemento.innerHTML = html;
+        } catch (erro) {
+          elemento.innerHTML = "<p>Erro ao carregar componente.</p>";
+          console.error("Erro:", erro);
+        }
+      }
+
+      // Carregamento dos componentes
+      carregarComponente("header-container", "header/header.html");
+      carregarComponente("footer-container", "footer/footer.html");
+
+      // Carregamento dos componentes internos
+      carregarComponente("cards-container", "cards/cards.html");
+
+      carregarComponente("acordeao-container", "acordeao/acordeao.html").then(
+        () => {
+          iniciarAcordeao("#acordeao-container");
+        }
+      );
+
+      carregarComponente(
+        "carroussel-container",
+        "carroussel/carroussel.html"
+      ).then(() => {
+        iniciarCarroussel("#carroussel-container");
+      });
+    </script>
+  </body>
+</html>

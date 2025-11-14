@@ -1,37 +1,36 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Header Neon Verde</title>
-    <link rel="stylesheet" href="style.css" />
+    <title>Rock Design Web</title>
   </head>
   <body>
-    <header class="neon-header">
-      <div class="logo"><img src="img/logo.png" alt="" /> M2</div>
+    <header id="cabecalho-principal">
+      <div class="area-logo">
+        <img src="../img/logo.png" alt="Logo da empresa" class="imagem-logo" />
+        <span class="texto-logo">Rock</span>
+      </div>
 
-      <nav class="nav-links">
-        <a href="#">Home</a>
+      <nav class="menu-navegacao">
+        <a href="#">Início</a>
         <a href="#">Sobre</a>
         <a href="#">Serviços</a>
         <a href="#">Contato</a>
       </nav>
 
-      <div class="header-controls">
-        <input type="text" placeholder="Pesquisar..." />
-        <select>
+      <div class="area-controles">
+        <input type="text" placeholder="Pesquisar..." class="campo-pesquisa" />
+
+        <select class="campo-categoria">
           <option value="">Categoria</option>
           <option value="web">Web</option>
           <option value="design">Design</option>
           <option value="mobile">Mobile</option>
         </select>
-        <button>Entrar</button>
+
+        <button class="botao-entrar">Entrar</button>
       </div>
     </header>
-
-    <main>
-      <h1>Bem-vindos alunos Design Web =D</h1>
-      <p>Parabéns por mais essa conquista!!!</p>
-    </main>
   </body>
 </html>

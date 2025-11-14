@@ -1,0 +1,22 @@
+.conteudo-principal {
+  display: flex;
+  gap: 20px;
+  padding: var(--padding-main);
+  flex-wrap: wrap;
+}
+
+.menu-lateral {
+  flex: 0 0 250px;
+  background-color: var(--color-bg);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--border-radius);
+  padding: 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+.area-conteudo {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}

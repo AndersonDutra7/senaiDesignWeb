@@ -1,0 +1,44 @@
+:root {
+  /* CORES */
+  --color-bg: #111;
+  --color-primary: #0f0;
+  --color-primary-dark: #0a0;
+  --color-text: #e6e6e6;
+  --color-text-hover: #fff;
+
+  /* TIPOGRAFIA */
+  --font-main: "Arial", Helvetica, sans-serif;
+
+  /* BORDAS E SOMBRAS */
+  --border-radius: 8px;
+  --shadow-soft: 0 0 10px var(--color-primary);
+  --shadow-intense: 0 0 20px var(--color-primary);
+  --text-glow: 0 0 5px var(--color-primary), 0 0 15px var(--color-primary);
+
+  /* ESPAÇAMENTOS */
+  --padding-main: 40px;
+  --padding-header: 15px 40px;
+  --gap-links: 15px;
+  --gap-controles: 12px;
+}
+
+body {
+  background-color: var(--color-bg);
+}
+
+main {
+  padding: 40px;
+  color: #0f0;
+  font-family: Arial, Helvetica, sans-serif;
+  text-shadow: 0 0 5px #0f0;
+}
+
+h1 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.1rem;
+  line-height: 1.6rem;
+}

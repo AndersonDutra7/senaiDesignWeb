@@ -1,0 +1,93 @@
+/* HEADER */
+#cabecalho-principal {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--padding-header);
+  background: var(--color-bg);
+  border-bottom: 2px solid var(--color-primary);
+  box-shadow: var(--shadow-intense);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.area-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--color-primary);
+  text-shadow: var(--text-glow);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--border-radius);
+  padding: 5px 10px;
+  box-shadow: var(--shadow-soft), 0 0 15px var(--color-primary);
+}
+
+.imagem-logo {
+  height: 100px;
+  width: auto;
+  border-radius: var(--border-radius);
+}
+
+.menu-navegacao a {
+  margin: 0 var(--gap-links);
+  color: var(--color-primary);
+  text-decoration: none;
+  font-weight: 500;
+  text-shadow: var(--text-glow);
+  transition: 0.3s;
+}
+
+.menu-navegacao a:hover {
+  color: var(--color-text-hover);
+  text-shadow: 0 0 12px var(--color-primary), 0 0 25px var(--color-primary);
+}
+
+.area-controles {
+  display: flex;
+  align-items: center;
+  gap: var(--gap-controles);
+}
+
+.campo-pesquisa,
+.campo-categoria {
+  padding: 6px 10px;
+  border: 1px solid var(--color-primary);
+  border-radius: var(--border-radius);
+  background: transparent;
+  color: var(--color-primary);
+  outline: none;
+  text-shadow: 0 0 5px var(--color-primary);
+  transition: 0.3s;
+}
+
+.campo-pesquisa::placeholder {
+  color: var(--color-primary);
+  opacity: 0.7;
+}
+
+.campo-pesquisa:focus,
+.campo-categoria:focus {
+  box-shadow: var(--shadow-soft);
+}
+
+/* BOTÃO */
+.botao-entrar {
+  padding: 8px 16px;
+  background: var(--color-primary);
+  border: none;
+  border-radius: var(--border-radius);
+  color: var(--color-bg);
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: var(--shadow-soft), 0 0 20px var(--color-primary);
+  transition: 0.3s;
+}
+
+.botao-entrar:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 15px var(--color-primary), 0 0 30px var(--color-primary);
+}

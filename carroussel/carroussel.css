@@ -1,0 +1,70 @@
+.carroussel-wrapper {
+  position: relative;
+  max-width: 800px;
+  margin: 40px auto;
+  overflow: hidden;
+  border: 2px solid var(--color-primary);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-soft);
+  background: var(--color-bg);
+}
+
+.carroussel-track {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+}
+
+.carroussel-item {
+  min-width: 100%;
+  text-align: center;
+  padding: 20px;
+}
+
+.carroussel-item img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+  margin-bottom: 15px;
+  box-shadow: var(--shadow-soft);
+}
+
+.carroussel-item h3 {
+  color: var(--color-primary);
+  margin-bottom: 8px;
+  text-shadow: var(--text-glow);
+}
+
+.carroussel-item p {
+  color: var(--color-text);
+  font-size: 1rem;
+  line-height: 1.4rem;
+}
+
+/* Botões de navegação */
+.carroussel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0, 255, 0, 0.2);
+  border: 2px solid var(--color-primary);
+  color: var(--color-primary);
+  font-size: 2rem;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: var(--border-radius);
+  transition: 0.3s;
+}
+
+.carroussel-btn:hover {
+  background: rgba(0, 255, 0, 0.4);
+  color: var(--color-text);
+}
+
+.carroussel-btn.prev {
+  left: 10px;
+}
+
+.carroussel-btn.next {
+  right: 10px;
+}
